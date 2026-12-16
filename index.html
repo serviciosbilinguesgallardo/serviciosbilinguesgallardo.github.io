@@ -20,7 +20,10 @@
   .hero h1 span{color:var(--accent)}
   .hero p{font-size:1.15rem;color:#cbd5e1;max-width:620px;margin:.5rem 0}
   .langs{margin-top:1.2rem;display:flex;flex-wrap:wrap;gap:.5rem}
-  .langs span{background:#1e293b;border:1px solid #334155;border-radius:99px;padding:.4rem .9rem;font-weight:700}
+  .langs button{width:auto;background:#1e293b;border:1px solid #334155;border-radius:99px;padding:.4rem .9rem;font-weight:700;color:#fff;font-size:1rem;cursor:pointer}
+  .langs button.active{background:var(--accent);border-color:var(--accent)}
+  .langs button:hover{background:#334155}
+  .langs button.active:hover{background:var(--accent)}
   .cta{display:inline-block;margin-top:1.5rem;background:var(--lime);color:#052e16;font-weight:800;text-decoration:none;padding:.9rem 1.6rem;border-radius:12px;font-size:1.05rem}
   main{max-width:860px;margin:0 auto;padding:1rem 1.25rem 2rem}
   .card{background:#fff;border-radius:20px;padding:1.5rem;margin:-1.2rem 0 1.25rem;box-shadow:0 10px 30px rgba(15,23,42,.10)}
@@ -48,68 +51,72 @@
 <body>
 <header class="hero">
   <div class="hero-inner">
-    <span class="eyebrow">Cleveland, OH y alrededores</span>
-    <h1>No estás solo.<br>Nosotros hablamos <span>por vos.</span></h1>
-    <p>Te acompañamos en español en tus citas, llamadas, formularios y trámites — con paciencia, respeto y todo explicado en tu idioma.</p>
-    <div class="langs"><span>🇺🇸 English</span><span>🇪🇸 Español</span><span>🇧🇷 Português</span></div>
+    <span class="eyebrow" data-i18n="eyebrow">Cleveland, OH y alrededores</span>
+    <h1><span data-i18n="h1a" style="color:#fff">No estás solo.</span><br><span data-i18n="h1b" style="color:#fff">Nosotros hablamos</span> <span data-i18n="h1c">por vos.</span></h1>
+    <p data-i18n="heroText">Te acompañamos en español en tus citas, llamadas, formularios y trámites — con paciencia, respeto y todo explicado en tu idioma.</p>
+    <div class="langs">
+      <button type="button" id="btn-es" class="active">🇪🇸 Español</button>
+      <button type="button" id="btn-en">🇺🇸 English</button>
+      <button type="button" id="btn-pt">🇧🇷 Português</button>
+    </div>
     <a class="cta" href="https://wa.me/15169747657">📲 WhatsApp: 516-974-7657</a>
   </div>
 </header>
 <main>
   <section class="card">
-    <h2>Servicios y precios</h2>
+    <h2 data-i18n="servicesTitle">Servicios y precios</h2>
     <div class="grid">
-      <div class="svc"><b>📅 Citas y acompañamiento</b><small>Te ayudamos a agendar y prepararte para tu cita.</small><span class="price">$50</span></div>
-      <div class="svc"><b>📞 Llamadas con intérprete</b><small>Gabriel se une a la llamada como tercera persona e interpreta por ti. Inglés, español y portugués.</small><span class="price">$60</span></div>
-      <div class="svc"><b>📝 Llenado de formularios</b><small>Te ayudamos a completar tus formularios correctamente.</small><span class="price">$60</span></div>
-      <div class="svc"><b>🤝 Interpretación en persona</b><small>Gabriel te acompaña e interpreta en tu cita. Inglés, español y portugués.</small><span class="price">$200</span></div>
+      <div class="svc"><b data-i18n="svc1">📅 Citas y acompañamiento</b><small data-i18n="svc1d">Te ayudamos a agendar y prepararte para tu cita.</small><span class="price">$50</span></div>
+      <div class="svc"><b data-i18n="svc2">📞 Llamadas con intérprete</b><small data-i18n="svc2d">Gabriel se une a la llamada como tercera persona e interpreta por ti. Inglés, español y portugués.</small><span class="price">$60</span></div>
+      <div class="svc"><b data-i18n="svc3">📝 Llenado de formularios</b><small data-i18n="svc3d">Te ayudamos a completar tus formularios correctamente.</small><span class="price">$60</span></div>
+      <div class="svc"><b data-i18n="svc4">🤝 Interpretación en persona</b><small data-i18n="svc4d">Gabriel te acompaña e interpreta en tu cita. Inglés, español y portugués.</small><span class="price">$200</span></div>
     </div>
-    <p class="note">Reservas en persona a más de 15 millas de Cleveland llevan un cargo extra de viaje, que se confirma antes de tu reserva.</p>
+    <p class="note" data-i18n="travelNote">Reservas en persona a más de 15 millas de Cleveland llevan un cargo extra de viaje, que se confirma antes de tu reserva.</p>
   </section>
 
   <section class="card">
-    <h2>Reserva en 3 pasos</h2>
+    <h2 data-i18n="bookTitle">Reserva en 3 pasos</h2>
     <ol>
-      <li>Elige tu servicio y fecha.</li>
-      <li>Paga con Cash App, Venmo o Zelle.</li>
-      <li>Envíanos por WhatsApp tus datos y la captura del pago. Recibirás tu folio de confirmación.</li>
+      <li data-i18n="step1">Elige tu servicio y fecha.</li>
+      <li data-i18n="step2">Paga con Cash App, Venmo o Zelle.</li>
+      <li data-i18n="step3">Envíanos por WhatsApp tus datos y la captura del pago. Recibirás tu folio de confirmación.</li>
     </ol>
     <form id="booking">
-      <label for="service">Servicio</label>
+      <label for="service" data-i18n="lblService">Servicio</label>
       <select id="service" required>
-        <option value="">Elige un servicio…</option>
-        <option data-price="50">Citas y acompañamiento — $50</option>
-        <option data-price="60">Llamadas con intérprete — $60</option>
-        <option data-price="60">Llenado de formularios — $60</option>
-        <option data-price="200">Interpretación en persona — $200</option>
+        <option value="" data-i18n="optChooseService">Elige un servicio…</option>
+        <option data-price="50" data-es-name="Citas y acompañamiento — $50" data-i18n="opt1">Citas y acompañamiento — $50</option>
+        <option data-price="60" data-es-name="Llamadas con intérprete — $60" data-i18n="opt2">Llamadas con intérprete — $60</option>
+        <option data-price="60" data-es-name="Llenado de formularios — $60" data-i18n="opt3">Llenado de formularios — $60</option>
+        <option data-price="200" data-es-name="Interpretación en persona — $200" data-i18n="opt4">Interpretación en persona — $200</option>
       </select>
-      <label for="name">Tu nombre completo</label>
-      <input id="name" required placeholder="Nombre y apellido">
-      <label for="phone">Tu teléfono / WhatsApp</label>
-      <input id="phone" required placeholder="Ej. 216-555-0100">
-      <label for="date">Fecha y hora que prefieres</label>
+      <label for="name" data-i18n="lblName">Tu nombre completo</label>
+      <input id="name" required data-ph="phName" placeholder="Nombre y apellido">
+      <label for="phone" data-i18n="lblPhone">Tu teléfono / WhatsApp</label>
+      <input id="phone" required data-ph="phPhone" placeholder="Ej. 216-555-0100">
+      <label for="date" data-i18n="lblDate">Fecha y hora que prefieres</label>
       <input id="date" type="datetime-local" required>
-      <label for="lang">¿En qué idioma necesitas ayuda?</label>
+      <label for="lang" data-i18n="lblLang">¿En qué idioma necesitas ayuda?</label>
       <select id="lang" required>
-        <option value="">Elige un idioma…</option>
+        <option value="" data-i18n="optChooseLang">Elige un idioma…</option>
         <option>Español</option>
         <option>English</option>
         <option>Português</option>
       </select>
-      <label for="notes">Detalles (lugar, tipo de cita, idioma)</label>
-      <textarea id="notes" rows="3" placeholder="Cuéntanos brevemente qué necesitas…"></textarea>
+      <label for="notes" data-i18n="lblNotes">Detalles (lugar, tipo de cita, idioma)</label>
+      <textarea id="notes" rows="3" data-ph="phNotes" placeholder="Cuéntanos brevemente qué necesitas…"></textarea>
       <p id="total" style="font-weight:800;color:#ff5a1f"></p>
-      <button type="submit">Generar mi folio y enviar por WhatsApp</button>
+      <button type="submit" data-i18n="btnSubmit">Generar mi folio y enviar por WhatsApp</button>
     </form>
     <div class="folio" id="folioBox">
-      <p>Tu folio de confirmación es:</p>
+      <p data-i18n="folioIntro">Tu folio de confirmación es:</p>
       <b id="folio"></b>
-      <p>Se abrirá WhatsApp con todos tus datos y tu folio. Adjunta ahí la captura de tu pago.</p>
+      <p data-i18n="folioNote">Se abrirá WhatsApp con todos tus datos y tu folio. Adjunta ahí la captura de tu pago.</p>
     </div>
   </section>
 
   <section class="card">
-    <h2>Pago</h2>
+    <h2 data-i18n="payTitle">Pago</h2>
     <div class="pay">
       <div><b>Cash App</b>$Gabo502</div>
       <div><b>Venmo</b>Gabriel-Gallardo-53</div>
@@ -118,18 +125,132 @@
   </section>
 
   <section class="card">
-    <p class="disclaimer"><b>Aviso importante:</b> Este servicio no brinda asesoría legal ni realiza trámites migratorios. La decisión sobre tu trámite es tuya, y Gabriel no es responsable de los resultados. No se hacen reembolsos.</p>
+    <p class="disclaimer"><b data-i18n="discTitle">Aviso importante:</b> <span data-i18n="discText">Este servicio no brinda asesoría legal ni realiza trámites migratorios. La decisión sobre tu trámite es tuya, y Gabriel no es responsable de los resultados. No se hacen reembolsos.</span></p>
   </section>
 </main>
 <footer>Servicios Bilingües Gallardo · Cleveland, OH · WhatsApp 516-974-7657</footer>
 <script>
+  var copy = {
+    es: {
+      eyebrow: "Cleveland, OH y alrededores",
+      h1a: "No estás solo.", h1b: "Nosotros hablamos", h1c: "por vos.",
+      heroText: "Te acompañamos en español en tus citas, llamadas, formularios y trámites — con paciencia, respeto y todo explicado en tu idioma.",
+      servicesTitle: "Servicios y precios",
+      svc1: "📅 Citas y acompañamiento", svc1d: "Te ayudamos a agendar y prepararte para tu cita.",
+      svc2: "📞 Llamadas con intérprete", svc2d: "Gabriel se une a la llamada como tercera persona e interpreta por ti. Inglés, español y portugués.",
+      svc3: "📝 Llenado de formularios", svc3d: "Te ayudamos a completar tus formularios correctamente.",
+      svc4: "🤝 Interpretación en persona", svc4d: "Gabriel te acompaña e interpreta en tu cita. Inglés, español y portugués.",
+      travelNote: "Reservas en persona a más de 15 millas de Cleveland llevan un cargo extra de viaje, que se confirma antes de tu reserva.",
+      bookTitle: "Reserva en 3 pasos",
+      step1: "Elige tu servicio y fecha.",
+      step2: "Paga con Cash App, Venmo o Zelle.",
+      step3: "Envíanos por WhatsApp tus datos y la captura del pago. Recibirás tu folio de confirmación.",
+      lblService: "Servicio", optChooseService: "Elige un servicio…",
+      opt1: "Citas y acompañamiento — $50", opt2: "Llamadas con intérprete — $60",
+      opt3: "Llenado de formularios — $60", opt4: "Interpretación en persona — $200",
+      lblName: "Tu nombre completo", phName: "Nombre y apellido",
+      lblPhone: "Tu teléfono / WhatsApp", phPhone: "Ej. 216-555-0100",
+      lblDate: "Fecha y hora que prefieres",
+      lblLang: "¿En qué idioma necesitas ayuda?", optChooseLang: "Elige un idioma…",
+      lblNotes: "Detalles (lugar, tipo de cita, idioma)", phNotes: "Cuéntanos brevemente qué necesitas…",
+      totalLabel: "Total a pagar: $",
+      btnSubmit: "Generar mi folio y enviar por WhatsApp",
+      folioIntro: "Tu folio de confirmación es:",
+      folioNote: "Se abrirá WhatsApp con todos tus datos y tu folio. Adjunta ahí la captura de tu pago.",
+      payTitle: "Pago",
+      discTitle: "Aviso importante:",
+      discText: "Este servicio no brinda asesoría legal ni realiza trámites migratorios. La decisión sobre tu trámite es tuya, y Gabriel no es responsable de los resultados. No se hacen reembolsos."
+    },
+    en: {
+      eyebrow: "Cleveland, OH and surroundings",
+      h1a: "You're not alone.", h1b: "We speak", h1c: "for you.",
+      heroText: "We stand with you at your appointments, calls, forms and paperwork — with patience, respect, and everything explained in your language.",
+      servicesTitle: "Services and prices",
+      svc1: "📅 Appointments and accompaniment", svc1d: "We help you schedule and prepare for your appointment.",
+      svc2: "📞 Calls with an interpreter", svc2d: "Gabriel joins the call as a third person and interprets for you. English, Spanish and Portuguese.",
+      svc3: "📝 Form filling", svc3d: "We help you complete your forms correctly.",
+      svc4: "🤝 In-person interpreting", svc4d: "Gabriel goes with you and interprets at your appointment. English, Spanish and Portuguese.",
+      travelNote: "In-person bookings more than 15 miles from Cleveland carry an extra travel charge, confirmed before your booking.",
+      bookTitle: "Book in 3 steps",
+      step1: "Choose your service and date.",
+      step2: "Pay with Cash App, Venmo or Zelle.",
+      step3: "Send us your details and the payment screenshot on WhatsApp. You'll receive your confirmation folio.",
+      lblService: "Service", optChooseService: "Choose a service…",
+      opt1: "Appointments and accompaniment — $50", opt2: "Calls with an interpreter — $60",
+      opt3: "Form filling — $60", opt4: "In-person interpreting — $200",
+      lblName: "Your full name", phName: "First and last name",
+      lblPhone: "Your phone / WhatsApp", phPhone: "E.g. 216-555-0100",
+      lblDate: "Preferred date and time",
+      lblLang: "What language do you need help in?", optChooseLang: "Choose a language…",
+      lblNotes: "Details (place, type of appointment, language)", phNotes: "Tell us briefly what you need…",
+      totalLabel: "Total to pay: $",
+      btnSubmit: "Generate my folio and send on WhatsApp",
+      folioIntro: "Your confirmation folio is:",
+      folioNote: "WhatsApp will open with all your details and your folio. Attach your payment screenshot there.",
+      payTitle: "Payment",
+      discTitle: "Important notice:",
+      discText: "This service does not provide legal advice or handle immigration procedures. The decision about your case is yours, and Gabriel is not responsible for the results. No refunds."
+    },
+    pt: {
+      eyebrow: "Cleveland, OH e arredores",
+      h1a: "Você não está sozinho.", h1b: "Nós falamos", h1c: "por você.",
+      heroText: "Acompanhamos você nos seus compromissos, ligações, formulários e trâmites — com paciência, respeito e tudo explicado no seu idioma.",
+      servicesTitle: "Serviços e preços",
+      svc1: "📅 Compromissos e acompanhamento", svc1d: "Ajudamos você a agendar e se preparar para o seu compromisso.",
+      svc2: "📞 Ligações com intérprete", svc2d: "Gabriel entra na ligação como terceira pessoa e interpreta para você. Inglês, espanhol e português.",
+      svc3: "📝 Preenchimento de formulários", svc3d: "Ajudamos você a preencher seus formulários corretamente.",
+      svc4: "🤝 Interpretação presencial", svc4d: "Gabriel acompanha você e interpreta no seu compromisso. Inglês, espanhol e português.",
+      travelNote: "Reservas presenciais a mais de 15 milhas de Cleveland têm uma taxa extra de viagem, confirmada antes da sua reserva.",
+      bookTitle: "Reserve em 3 passos",
+      step1: "Escolha o serviço e a data.",
+      step2: "Pague com Cash App, Venmo ou Zelle.",
+      step3: "Envie seus dados e a captura do pagamento pelo WhatsApp. Você receberá seu folio de confirmação.",
+      lblService: "Serviço", optChooseService: "Escolha um serviço…",
+      opt1: "Compromissos e acompanhamento — $50", opt2: "Ligações com intérprete — $60",
+      opt3: "Preenchimento de formulários — $60", opt4: "Interpretação presencial — $200",
+      lblName: "Seu nome completo", phName: "Nome e sobrenome",
+      lblPhone: "Seu telefone / WhatsApp", phPhone: "Ex. 216-555-0100",
+      lblDate: "Data e hora de preferência",
+      lblLang: "Em que idioma você precisa de ajuda?", optChooseLang: "Escolha um idioma…",
+      lblNotes: "Detalhes (local, tipo de compromisso, idioma)", phNotes: "Conte brevemente o que você precisa…",
+      totalLabel: "Total a pagar: $",
+      btnSubmit: "Gerar meu folio e enviar pelo WhatsApp",
+      folioIntro: "Seu folio de confirmação é:",
+      folioNote: "O WhatsApp abrirá com todos os seus dados e seu folio. Anexe lá a captura do seu pagamento.",
+      payTitle: "Pagamento",
+      discTitle: "Aviso importante:",
+      discText: "Este serviço não oferece assessoria jurídica nem realiza trâmites migratórios. A decisão sobre o seu caso é sua, e Gabriel não é responsável pelos resultados. Não há reembolsos."
+    }
+  };
+  var lang = "es";
+  function setLang(next) {
+    lang = next;
+    document.documentElement.lang = next;
+    ["es", "en", "pt"].forEach(function (l) {
+      document.getElementById("btn-" + l).classList.toggle("active", l === next);
+    });
+    document.querySelectorAll("[data-i18n]").forEach(function (node) {
+      var key = node.getAttribute("data-i18n");
+      if (copy[next][key]) node.textContent = copy[next][key];
+    });
+    document.querySelectorAll("[data-ph]").forEach(function (node) {
+      var key = node.getAttribute("data-ph");
+      if (copy[next][key]) node.setAttribute("placeholder", copy[next][key]);
+    });
+    updateTotal();
+  }
+  document.getElementById("btn-es").addEventListener("click", function () { setLang("es"); });
+  document.getElementById("btn-en").addEventListener("click", function () { setLang("en"); });
+  document.getElementById("btn-pt").addEventListener("click", function () { setLang("pt"); });
+
   const form = document.getElementById('booking');
   const service = document.getElementById('service');
   const total = document.getElementById('total');
-  service.addEventListener('change', () => {
+  function updateTotal() {
     const opt = service.selectedOptions[0];
-    total.textContent = opt && opt.dataset.price ? 'Total a pagar: $' + opt.dataset.price : '';
-  });
+    total.textContent = opt && opt.dataset.price ? copy[lang].totalLabel + opt.dataset.price : '';
+  }
+  service.addEventListener('change', updateTotal);
   form.addEventListener('submit', (e) => {
     e.preventDefault();
     const opt = service.selectedOptions[0];
@@ -138,7 +259,7 @@
     document.getElementById('folioBox').style.display = 'block';
     const msg = 'Hola Gabriel, quiero reservar un servicio:%0A' +
       'Folio: ' + folio + '%0A' +
-      'Servicio: ' + encodeURIComponent(opt.text) + '%0A' +
+      'Servicio: ' + encodeURIComponent(opt.dataset.esName || opt.text) + '%0A' +
       'Idioma en el que necesita ayuda: ' + encodeURIComponent(document.getElementById('lang').value) + '%0A' +
       'Nombre: ' + encodeURIComponent(document.getElementById('name').value) + '%0A' +
       'Teléfono: ' + encodeURIComponent(document.getElementById('phone').value) + '%0A' +
