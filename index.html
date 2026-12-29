@@ -34,6 +34,7 @@
   .svc small{color:var(--muted);display:block;margin-top:.25rem}
   .price{display:block;margin-top:.6rem;font-size:1.4rem;font-weight:900;color:var(--accent)}
   .note{color:var(--muted);font-size:.9rem;margin-top:.8rem}
+  .legal-note{background:#fff7ed;border:2px solid var(--accent);border-radius:14px;padding:.9rem 1rem;font-weight:800;margin:0 0 1rem}
   label{display:block;font-weight:700;margin:.8rem 0 .3rem}
   input,select,textarea{width:100%;padding:.75rem;border:1.5px solid #cbd5e1;border-radius:10px;font-size:1rem}
   button{background:var(--ink);color:#fff;border:0;padding:1rem 1.4rem;border-radius:12px;font-size:1.05rem;font-weight:800;cursor:pointer;width:100%}
@@ -65,11 +66,12 @@
 <main>
   <section class="card">
     <h2 data-i18n="servicesTitle">Servicios y precios</h2>
+    <p class="legal-note" data-i18n="legalNote">⚠️ No soy abogado y no doy consejo legal ni representación. Te ayudo con el idioma: agendar citas, interpretar llamadas, llenar formularios y acompañarte interpretando.</p>
     <div class="grid">
-      <div class="svc"><b data-i18n="svc1">📅 Citas y acompañamiento</b><small data-i18n="svc1d">Te ayudamos a agendar y prepararte para tu cita.</small><span class="price">$30</span></div>
-      <div class="svc"><b data-i18n="svc2">📞 Llamadas con intérprete</b><small data-i18n="svc2d">Gabriel se une a la llamada como tercera persona e interpreta por ti. Inglés, español y portugués.</small><span class="price">$40</span></div>
-      <div class="svc"><b data-i18n="svc3">📝 Llenado de formularios</b><small data-i18n="svc3d">Te ayudamos a completar tus formularios correctamente.</small><span class="price">$40</span></div>
-      <div class="svc"><b data-i18n="svc4">🤝 Interpretación en persona</b><small data-i18n="svc4d">Gabriel te acompaña e interpreta en tu cita. Inglés, español y portugués.</small><span class="price">$200</span></div>
+      <div class="svc"><b data-i18n="svc1">📅 Citas y acompañamiento</b><small data-i18n="svc1d">Gabriel llama por vos para agendar, reprogramar o cancelar tu cita (doctor, escuela, DMV, oficinas) y te prepara para ese día. No te representa ni habla por vos en asuntos legales.</small><span class="price">$30</span></div>
+      <div class="svc"><b data-i18n="svc2">📞 Llamadas con intérprete</b><small data-i18n="svc2d">Llamada en conferencia: Gabriel se une como tercera persona e interpreta por teléfono con bancos, seguros, servicios y oficinas, traduciendo lo que dice cada parte. Inglés, español y portugués.</small><span class="price">$40</span></div>
+      <div class="svc"><b data-i18n="svc3">📝 Llenado de formularios</b><small data-i18n="svc3d">Te ayudamos a llenar formularios y a entender cartas y documentos en inglés, paso a paso. No damos consejo legal sobre qué responder en asuntos legales.</small><span class="price">$40</span></div>
+      <div class="svc"><b data-i18n="svc4">🤝 Interpretación en persona</b><small data-i18n="svc4d">Gabriel te acompaña en persona e interpreta en tu cita (doctor, escuela, oficinas). Solo interpreta: no te representa. Inglés, español y portugués.</small><span class="price">$200</span></div>
     </div>
     <p class="note" data-i18n="travelNote">Reservas en persona a más de 15 millas de Cleveland llevan un cargo extra de viaje, que se confirma antes de tu reserva.</p>
   </section>
@@ -125,7 +127,7 @@
   </section>
 
   <section class="card">
-    <p class="disclaimer"><b data-i18n="discTitle">Aviso importante:</b> <span data-i18n="discText">Este servicio no brinda asesoría legal ni realiza trámites migratorios. La decisión sobre tu trámite es tuya, y Gabriel no es responsable de los resultados. No se hacen reembolsos.</span></p>
+    <p class="disclaimer"><b data-i18n="discTitle">Aviso importante:</b> <span data-i18n="discText">Gabriel no es abogado: este servicio no brinda asesoría legal, representación ni realiza trámites migratorios. La decisión sobre tu trámite es tuya, y Gabriel no es responsable de los resultados. No se hacen reembolsos.</span></p>
   </section>
 </main>
 <footer>Servicios Bilingües Gallardo · Cleveland, OH · WhatsApp 516-974-7657</footer>
@@ -136,10 +138,11 @@
       h1a: "No estás solo.", h1b: "Nosotros hablamos", h1c: "por vos.",
       heroText: "Te acompañamos en español en tus citas, llamadas, formularios y trámites — con paciencia, respeto y todo explicado en tu idioma.",
       servicesTitle: "Servicios y precios",
-      svc1: "📅 Citas y acompañamiento", svc1d: "Te ayudamos a agendar y prepararte para tu cita.",
-      svc2: "📞 Llamadas con intérprete", svc2d: "Gabriel se une a la llamada como tercera persona e interpreta por ti. Inglés, español y portugués.",
-      svc3: "📝 Llenado de formularios", svc3d: "Te ayudamos a completar tus formularios correctamente.",
-      svc4: "🤝 Interpretación en persona", svc4d: "Gabriel te acompaña e interpreta en tu cita. Inglés, español y portugués.",
+      legalNote: "⚠️ No soy abogado y no doy consejo legal ni representación. Te ayudo con el idioma: agendar citas, interpretar llamadas, llenar formularios y acompañarte interpretando.",
+      svc1: "📅 Citas y acompañamiento", svc1d: "Gabriel llama por vos para agendar, reprogramar o cancelar tu cita (doctor, escuela, DMV, oficinas) y te prepara para ese día. No te representa ni habla por vos en asuntos legales.",
+      svc2: "📞 Llamadas con intérprete", svc2d: "Llamada en conferencia: Gabriel se une como tercera persona e interpreta por teléfono con bancos, seguros, servicios y oficinas, traduciendo lo que dice cada parte. Inglés, español y portugués.",
+      svc3: "📝 Llenado de formularios", svc3d: "Te ayudamos a llenar formularios y a entender cartas y documentos en inglés, paso a paso. No damos consejo legal sobre qué responder en asuntos legales.",
+      svc4: "🤝 Interpretación en persona", svc4d: "Gabriel te acompaña en persona e interpreta en tu cita (doctor, escuela, oficinas). Solo interpreta: no te representa. Inglés, español y portugués.",
       travelNote: "Reservas en persona a más de 15 millas de Cleveland llevan un cargo extra de viaje, que se confirma antes de tu reserva.",
       bookTitle: "Reserva en 3 pasos",
       step1: "Elige tu servicio y fecha.",
@@ -159,17 +162,18 @@
       folioNote: "Se abrirá WhatsApp con todos tus datos y tu folio. Adjunta ahí la captura de tu pago.",
       payTitle: "Pago",
       discTitle: "Aviso importante:",
-      discText: "Este servicio no brinda asesoría legal ni realiza trámites migratorios. La decisión sobre tu trámite es tuya, y Gabriel no es responsable de los resultados. No se hacen reembolsos."
+      discText: "Gabriel no es abogado: este servicio no brinda asesoría legal, representación ni realiza trámites migratorios. La decisión sobre tu trámite es tuya, y Gabriel no es responsable de los resultados. No se hacen reembolsos."
     },
     en: {
       eyebrow: "Cleveland, OH and surroundings",
       h1a: "You're not alone.", h1b: "We speak", h1c: "for you.",
       heroText: "We stand with you at your appointments, calls, forms and paperwork — with patience, respect, and everything explained in your language.",
       servicesTitle: "Services and prices",
-      svc1: "📅 Appointments and accompaniment", svc1d: "We help you schedule and prepare for your appointment.",
-      svc2: "📞 Calls with an interpreter", svc2d: "Gabriel joins the call as a third person and interprets for you. English, Spanish and Portuguese.",
-      svc3: "📝 Form filling", svc3d: "We help you complete your forms correctly.",
-      svc4: "🤝 In-person interpreting", svc4d: "Gabriel goes with you and interprets at your appointment. English, Spanish and Portuguese.",
+      legalNote: "⚠️ I am not a lawyer and I do not give legal advice or representation. I help you with the language: scheduling appointments, interpreting calls, filling out forms, and interpreting in person.",
+      svc1: "📅 Appointments and accompaniment", svc1d: "Gabriel calls on your behalf to schedule, reschedule or cancel your appointment (doctor, school, DMV, offices) and helps you prepare. He does not represent you or speak for you in legal matters.",
+      svc2: "📞 Calls with an interpreter", svc2d: "Conference call: Gabriel joins as a third person and interprets by phone with banks, insurance, utilities and offices, translating what each side says. English, Spanish and Portuguese.",
+      svc3: "📝 Form filling", svc3d: "We help you fill out forms and understand letters and documents in English, step by step. We do not give legal advice on how to answer legal matters.",
+      svc4: "🤝 In-person interpreting", svc4d: "Gabriel goes with you in person and interprets at your appointment (doctor, school, offices). He only interprets: he does not represent you. English, Spanish and Portuguese.",
       travelNote: "In-person bookings more than 15 miles from Cleveland carry an extra travel charge, confirmed before your booking.",
       bookTitle: "Book in 3 steps",
       step1: "Choose your service and date.",
@@ -189,17 +193,18 @@
       folioNote: "WhatsApp will open with all your details and your folio. Attach your payment screenshot there.",
       payTitle: "Payment",
       discTitle: "Important notice:",
-      discText: "This service does not provide legal advice or handle immigration procedures. The decision about your case is yours, and Gabriel is not responsible for the results. No refunds."
+      discText: "Gabriel is not a lawyer: this service does not provide legal advice, representation, or handle immigration procedures. The decision about your case is yours, and Gabriel is not responsible for the results. No refunds."
     },
     pt: {
       eyebrow: "Cleveland, OH e arredores",
       h1a: "Você não está sozinho.", h1b: "Nós falamos", h1c: "por você.",
       heroText: "Acompanhamos você nos seus compromissos, ligações, formulários e trâmites — com paciência, respeito e tudo explicado no seu idioma.",
       servicesTitle: "Serviços e preços",
-      svc1: "📅 Compromissos e acompanhamento", svc1d: "Ajudamos você a agendar e se preparar para o seu compromisso.",
-      svc2: "📞 Ligações com intérprete", svc2d: "Gabriel entra na ligação como terceira pessoa e interpreta para você. Inglês, espanhol e português.",
-      svc3: "📝 Preenchimento de formulários", svc3d: "Ajudamos você a preencher seus formulários corretamente.",
-      svc4: "🤝 Interpretação presencial", svc4d: "Gabriel acompanha você e interpreta no seu compromisso. Inglês, espanhol e português.",
+      legalNote: "⚠️ Não sou advogado e não dou assessoria jurídica nem representação. Ajudo você com o idioma: agendar compromissos, interpretar ligações, preencher formulários e interpretar pessoalmente.",
+      svc1: "📅 Compromissos e acompanhamento", svc1d: "Gabriel liga por você para agendar, remarcar ou cancelar seu compromisso (médico, escola, DMV, repartições) e ajuda você a se preparar. Ele não representa você nem fala por você em assuntos jurídicos.",
+      svc2: "📞 Ligações com intérprete", svc2d: "Ligação em conferência: Gabriel entra como terceira pessoa e interpreta por telefone com bancos, seguros, serviços e repartições, traduzindo o que cada lado diz. Inglês, espanhol e português.",
+      svc3: "📝 Preenchimento de formulários", svc3d: "Ajudamos você a preencher formulários e entender cartas e documentos em inglês, passo a passo. Não damos assessoria jurídica sobre como responder em assuntos jurídicos.",
+      svc4: "🤝 Interpretação presencial", svc4d: "Gabriel acompanha você pessoalmente e interpreta no seu compromisso (médico, escola, repartições). Ele só interpreta: não representa você. Inglês, espanhol e português.",
       travelNote: "Reservas presenciais a mais de 15 milhas de Cleveland têm uma taxa extra de viagem, confirmada antes da sua reserva.",
       bookTitle: "Reserve em 3 passos",
       step1: "Escolha o serviço e a data.",
@@ -219,7 +224,7 @@
       folioNote: "O WhatsApp abrirá com todos os seus dados e seu folio. Anexe lá a captura do seu pagamento.",
       payTitle: "Pagamento",
       discTitle: "Aviso importante:",
-      discText: "Este serviço não oferece assessoria jurídica nem realiza trâmites migratórios. A decisão sobre o seu caso é sua, e Gabriel não é responsável pelos resultados. Não há reembolsos."
+      discText: "Gabriel não é advogado: este serviço não oferece assessoria jurídica, representação nem realiza trâmites migratórios. A decisão sobre o seu caso é sua, e Gabriel não é responsável pelos resultados. Não há reembolsos."
     }
   };
   var lang = "es";
